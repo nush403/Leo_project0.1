@@ -1,0 +1,12 @@
+{
+  "source": "/home/anushka/Leo_project/drift_results.csv",
+  "total_particles": 50,
+  "active_particles": 50,
+  "mean_lat": 13.008968693109534,
+  "mean_lon": 82.98060295642816,
+  "r95_km": 7.344761820968599,
+  "r95_area_km2": 169.4748688251865,
+  "bbox_width_km": 18.10280442988546,
+  "bbox_height_km": 9.733153076842925,
+  "bbox_area_km2": 176.19736663622538
+}
