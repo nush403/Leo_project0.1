@@ -8,6 +8,7 @@ folium==1.0.0
 fonttools==4.69.1
 idna==3.22
 Jinja2==3.1.6
+jplephem==2.24
 kiwisolver==1.5.1
 MarkupSafe==3.0.4
 matplotlib==3.11.2
@@ -19,6 +20,8 @@ pillow==13.0.0
 pyparsing==3.3.4
 python-dateutil==4.0.0
 requests==2.34.2
+sgp4==2.27
+skyfield==1.55
 tzdata==2026.6
 urllib3==2.8.1
 xarray==2026.12.0
