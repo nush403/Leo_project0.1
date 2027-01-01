@@ -46,7 +46,7 @@ The system has three parts.
 └── requirements.txt
 ```
 
-The first four Python files and the example outputs are the core of the project. The firmware and the bridge were added around them and do not modify them.
+The ground software is a chain of four modules, each reading the output of the previous one. `beacon_to_drift.py` connects the beacon receiver to that chain, and `fake_beacon.py` lets the chain be tested without hardware.
 
 ## Ground software pipeline
 
@@ -85,7 +85,7 @@ They must cover the drift period. The simulator returns no data for positions ou
 
 ## Running it
 
-**Her original scripts, as before**
+**Each stage on its own**
 
 ```
 python boat_drift_sim.py      # writes drift_results.csv and drift_map.html
@@ -106,7 +106,7 @@ python beacon_to_drift.py --log beacon_log.jsonl
 python beacon_to_drift.py --port /dev/ttyUSB0 --seconds 120      # COM3 on Windows
 ```
 
-`beacon_to_drift.py` takes the latest usable position as the last known position, runs the three modules, and writes everything to `output/`, so the example files in the project root stay untouched. Useful options:
+`beacon_to_drift.py` takes the latest usable position as the last known position, runs the three modules, and writes everything to `output/`, so the example results in the project root are kept as a reference. Useful options:
 
 | Option | Meaning |
 |---|---|
@@ -161,7 +161,7 @@ Known limitations:
 
 * The pass forecast in `leo_passes.py` always starts at the current time, not at the beacon time. For a past scenario the listed passes are for today.
 * Both satellites in `leo_passes.py` are SAR imaging satellites and are used as examples of LEO coverage. The beacon uplink itself is a terrestrial LoRa link standing in for a satellite receiver.
-* `docs/proposal` describes an Extended Kalman Filter tracker as a planned addition. The repository currently uses the particle ensemble for the search area.
+* The search area currently comes from the particle ensemble. An Extended Kalman Filter tracker that updates it with every new packet is planned as an extension (see `docs/proposal`).
 
 ## Next steps
 
