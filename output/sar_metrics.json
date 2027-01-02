@@ -1,0 +1,12 @@
+{
+  "source": "C:\\Users\\subra\\Downloads\\Leo_project0.1-new_carlo\\output\\drift_results.csv",
+  "total_particles": 50,
+  "active_particles": 50,
+  "mean_lat": 13.057183876654053,
+  "mean_lon": 83.01067430435609,
+  "r95_km": 7.181055774049795,
+  "r95_area_km2": 162.0042740370276,
+  "bbox_width_km": 17.083327191127637,
+  "bbox_height_km": 10.304668845062434,
+  "bbox_area_km2": 176.0380294764209
+}

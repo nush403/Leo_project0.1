@@ -1,0 +1,41 @@
+{
+  "target": {
+    "lat": 13.057,
+    "lon": 83.011
+  },
+  "window_start_utc": "2027-01-02T10:35:58Z",
+  "assumptions": {
+    "timing_error_s": 2.0,
+    "position_error_km": 20.0,
+    "crystal_ppm": 2.0,
+    "crystal_offset_hz": 1731.0
+  },
+  "passes": 5,
+  "profiles": [
+    {
+      "profile": "terrestrial SF10/125k",
+      "airtime_s": 0.412,
+      "offset_tol_hz": 12500.0,
+      "packet_tol_hz": 61.0,
+      "raw_offset_hz": 21701.0,
+      "residual_offset_hz": 3124.0,
+      "packet_change_hz": 111.5,
+      "offset_ok_raw": false,
+      "offset_ok_precomp": true,
+      "packet_ok": false
+    },
+    {
+      "profile": "satellite SF9/250k",
+      "airtime_s": 0.113,
+      "offset_tol_hz": 25000.0,
+      "packet_tol_hz": 244.1,
+      "raw_offset_hz": 21701.0,
+      "residual_offset_hz": 3084.0,
+      "packet_change_hz": 30.7,
+      "offset_ok_raw": true,
+      "offset_ok_precomp": true,
+      "packet_ok": true
+    }
+  ],
+  "table_fit_error_hz_max": 39.17
+}

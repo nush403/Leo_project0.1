@@ -1,0 +1,105 @@
+{
+  "target": {
+    "lat": 13.057,
+    "lon": 83.011
+  },
+  "window_start_utc": "2027-01-02T10:02:03Z",
+  "hours": 24.0,
+  "link": {
+    "freq_mhz": 865.5,
+    "sf": 10,
+    "bw_khz": 125.0,
+    "payload_bytes": 27,
+    "airtime_s": 0.4116
+  },
+  "thresholds": {
+    "offset_tolerance_hz": 12500.0,
+    "offset_tolerance_note": "10% of bandwidth (literature value)",
+    "in_packet_change_tolerance_hz": 61.0,
+    "in_packet_note": "BW / 2^(SF+1) (literature value)"
+  },
+  "worst_case": {
+    "max_abs_doppler_hz": 19969.2,
+    "max_change_in_one_packet_hz": 111.5,
+    "passes": 5,
+    "all_offsets_within_tolerance": false,
+    "all_packet_changes_within_tolerance": false
+  },
+  "passes": [
+    {
+      "satellite": "EOS-04",
+      "aos_utc": "2027-01-02T11:17:49Z",
+      "duration_s": 97.5,
+      "max_elevation_deg": 10.55,
+      "doppler_at_aos_hz": 4244.7,
+      "doppler_at_los_hz": -4240.0,
+      "max_abs_doppler_hz": 4244.7,
+      "max_abs_rate_hz_s": 88.86,
+      "change_in_one_packet_hz": 36.6,
+      "offset_within_tolerance": true,
+      "packet_change_within_tolerance": true,
+      "peak_time_s": 48.8,
+      "tle_source": "live_celestrak"
+    },
+    {
+      "satellite": "SENTINEL-1A",
+      "aos_utc": "2027-01-02T12:20:40Z",
+      "duration_s": 558.4,
+      "max_elevation_deg": 78.67,
+      "doppler_at_aos_hz": 19468.0,
+      "doppler_at_los_hz": -19456.6,
+      "max_abs_doppler_hz": 19468.0,
+      "max_abs_rate_hz_s": 215.31,
+      "change_in_one_packet_hz": 88.6,
+      "offset_within_tolerance": false,
+      "packet_change_within_tolerance": false,
+      "peak_time_s": 279.1,
+      "tle_source": "live_celestrak"
+    },
+    {
+      "satellite": "EOS-04",
+      "aos_utc": "2027-01-02T12:49:28Z",
+      "duration_s": 376.4,
+      "max_elevation_deg": 24.26,
+      "doppler_at_aos_hz": 16400.8,
+      "doppler_at_los_hz": -16358.3,
+      "max_abs_doppler_hz": 16400.8,
+      "max_abs_rate_hz_s": 139.77,
+      "change_in_one_packet_hz": 57.5,
+      "offset_within_tolerance": false,
+      "packet_change_within_tolerance": true,
+      "peak_time_s": 188.0,
+      "tle_source": "live_celestrak"
+    },
+    {
+      "satellite": "SENTINEL-1A",
+      "aos_utc": "2027-01-03T00:32:21Z",
+      "duration_s": 559.3,
+      "max_elevation_deg": 87.18,
+      "doppler_at_aos_hz": 19506.1,
+      "doppler_at_los_hz": -19507.4,
+      "max_abs_doppler_hz": 19507.4,
+      "max_abs_rate_hz_s": 219.0,
+      "change_in_one_packet_hz": 90.1,
+      "offset_within_tolerance": false,
+      "packet_change_within_tolerance": false,
+      "peak_time_s": 279.7,
+      "tle_source": "live_celestrak"
+    },
+    {
+      "satellite": "EOS-04",
+      "aos_utc": "2027-01-03T00:36:31Z",
+      "duration_s": 453.7,
+      "max_elevation_deg": 64.89,
+      "doppler_at_aos_hz": 19969.2,
+      "doppler_at_los_hz": -19957.3,
+      "max_abs_doppler_hz": 19969.2,
+      "max_abs_rate_hz_s": 270.87,
+      "change_in_one_packet_hz": 111.5,
+      "offset_within_tolerance": false,
+      "packet_change_within_tolerance": false,
+      "peak_time_s": 226.7,
+      "tle_source": "live_celestrak"
+    }
+  ]
+}
